@@ -25,4 +25,4 @@
 
 ### 📫 Connect with Me
 
-- **LinkedIn:** [linkedin.com/in/gabriel-ramos-2b4b3817a](https://linkedin.com/in/gabriel-ramos-2b4b3817a)
+- **LinkedIn:** [linkedin.com/in/g-dramos](https://linkedin.com/in/g-dramos)
